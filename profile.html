@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile Card</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+        }
+
+        body{
+            height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            background:linear-gradient(135deg,#4facfe,#00f2fe);
+            overflow:hidden;
+            position:relative;
+        }
+
+        /* Profile Card */
+
+        .profile-card{
+            width:350px;
+            padding:30px;
+            text-align:center;
+            background:rgba(255,255,255,0.15);
+            backdrop-filter:blur(10px);
+            border-radius:25px;
+            box-shadow:0 10px 30px rgba(0,0,0,0.3);
+            z-index:10;
+            color:white;
+            transition:0.4s;
+        }
+
+        .profile-card:hover{
+            transform:translateY(-10px);
+        }
+
+        /* Profile Image */
+
+        .profile-img{
+            width:140px;
+            height:140px;
+            border-radius:50%;
+            border:5px solid white;
+            object-fit:cover;
+            box-shadow:0 8px 20px rgba(0,0,0,0.4);
+            margin-bottom:20px;
+        }
+
+        .profile-card h2{
+            font-size:30px;
+            margin-bottom:10px;
+        }
+
+        .profile-card p{
+            font-size:16px;
+            margin-bottom:20px;
+            opacity:0.9;
+        }
+
+        /* Social Icons */
+
+        .social-icons{
+            margin-bottom:25px;
+        }
+
+        .social-icons a{
+            color:white;
+            font-size:22px;
+            margin:0 10px;
+            transition:0.3s;
+        }
+
+        .social-icons a:hover{
+            color:#000;
+            transform:scale(1.2);
+        }
+
+        /* Buttons */
+
+        .buttons button{
+            padding:12px 25px;
+            margin:10px;
+            border:none;
+            border-radius:30px;
+            font-size:16px;
+            cursor:pointer;
+            transition:0.3s;
+            box-shadow:0 5px 15px rgba(0,0,0,0.3);
+        }
+
+        .buttons button:first-child{
+            background:white;
+            color:#0072ff;
+        }
+
+        .buttons button:last-child{
+            background:#0072ff;
+            color:white;
+        }
+
+        .buttons button:hover{
+            transform:scale(1.05);
+        }
+
+        /* Animated Bubbles */
+
+        .bubble{
+            position:absolute;
+            bottom:-120px;
+            background:rgba(255,255,255,0.25);
+            border-radius:50%;
+            animation:rise 10s infinite ease-in;
+            box-shadow:0 0 20px rgba(255,255,255,0.5);
+        }
+
+        .x1{
+            width:40px;
+            height:40px;
+            left:10%;
+            animation-duration:8s;
+        }
+
+        .x2{
+            width:70px;
+            height:70px;
+            left:30%;
+            animation-duration:12s;
+        }
+
+        .x3{
+            width:30px;
+            height:30px;
+            left:50%;
+            animation-duration:10s;
+        }
+
+        .x4{
+            width:90px;
+            height:90px;
+            left:70%;
+            animation-duration:14s;
+        }
+
+        .x5{
+            width:50px;
+            height:50px;
+            left:90%;
+            animation-duration:9s;
+        }
+
+        @keyframes rise{
+            0%{
+                transform:translateY(0) scale(1);
+                opacity:0;
+            }
+
+            30%{
+                opacity:1;
+            }
+
+            100%{
+                transform:translateY(-1200px) scale(1.5);
+                opacity:0;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Animated Bubbles -->
+    <div class="bubble x1"></div>
+    <div class="bubble x2"></div>
+    <div class="bubble x3"></div>
+    <div class="bubble x4"></div>
+    <div class="bubble x5"></div>
+
+    <!-- Profile Card -->
+    <div class="profile-card">
+
+        <!-- Profile Image -->
+        <img src="https://media-maa3-2.cdn.whatsapp.net/v/t61.24694-24/514596932_745708071501420_7716415096612124247_n.jpg?ccb=11-4&oh=01_Q5Aa4gEiPhCe603Cmr3dHIePS2PYWe-zt_oyHLPGILTYKzw6Bw&oe=6A1919F8&_nc_sid=5e03e0&_nc_cat=108"alt="Profile Photo"
+        class="profile-img">
+
+        <h2>Beetrace</h2>
+        <p>B.Sc Computer Science Student</p>
+
+        <!-- Social Icons -->
+        <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+            <a href="#"><i class="fab fa-github"></i></a>
+        </div>
+
+        <!-- Buttons -->
+        <div class="buttons">
+            <button>Follow</button>
+            <button>Message</button>
+        </div>
+
+    </div>
+
+</body>
+</html>

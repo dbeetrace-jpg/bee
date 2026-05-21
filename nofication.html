@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Notifications Dashboard</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f7fa;
+}
+
+/* Sidebar */
+
+.sidebar{
+    width:240px;
+    height:100vh;
+    background:#0d3b56;
+    position:fixed;
+    left:0;
+    top:0;
+    padding-top:20px;
+}
+
+.menu{
+    list-style:none;
+}
+
+.menu li{
+    margin:10px 0;
+}
+
+.menu li a{
+    text-decoration:none;
+    color:white;
+    display:flex;
+    align-items:center;
+    gap:15px;
+    padding:15px 25px;
+    font-size:22px;
+    transition:0.3s;
+}
+
+.menu li a:hover{
+    background:rgba(255,255,255,0.1);
+    border-left:5px solid white;
+}
+
+/* Main Content */
+
+.main-content{
+    margin-left:240px;
+    padding:30px;
+}
+
+.title{
+    font-size:32px;
+    color:#0d3b56;
+    margin-bottom:25px;
+}
+
+/* Notification Box */
+
+.notification-box{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+/* Notification Card */
+
+.notification-card{
+    background:white;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    display:flex;
+    align-items:flex-start;
+    gap:20px;
+    transition:0.3s;
+}
+
+.notification-card:hover{
+    transform:translateY(-5px);
+}
+
+.notification-icon{
+    font-size:30px;
+    color:#0d3b56;
+}
+
+.notification-content h3{
+    color:#0d3b56;
+    margin-bottom:8px;
+}
+
+.notification-content p{
+    color:#555;
+    margin-bottom:5px;
+}
+
+.time{
+    font-size:14px;
+    color:gray;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Sidebar -->
+
+<div class="sidebar">
+
+    <ul class="menu">
+
+        <li>
+            <a href="#">
+                <i class="fa-solid fa-book"></i>
+                Courses
+            </a>
+        </li>
+
+        <li>
+            <a href="#">
+                <i class="fa-solid fa-chart-line"></i>
+                Results
+            </a>
+        </li>
+
+        <li>
+            <a href="#">
+                <i class="fa-solid fa-calendar"></i>
+                Attendance
+            </a>
+        </li>
+
+        <li>
+            <a href="#">
+                <i class="fa-solid fa-bell"></i>
+                Notifications
+            </a>
+        </li>
+
+        <li>
+            <a href="#">
+                <i class="fa-solid fa-gear"></i>
+                Settings
+            </a>
+        </li>
+
+        <li>
+            <a href="#">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Logout
+            </a>
+        </li>
+
+    </ul>
+
+</div>
+
+<!-- Main Content -->
+
+<div class="main-content">
+
+    <h1 class="title">Notifications</h1>
+
+    <div class="notification-box">
+
+        <!-- Notification 1 -->
+
+        <div class="notification-card">
+
+            <div class="notification-icon">
+                <i class="fa-solid fa-book"></i>
+            </div>
+
+            <div class="notification-content">
+                <h3>New Course Added</h3>
+                <p>Artificial Intelligence course has been added.</p>
+                <span class="time">2 hours ago</span>
+            </div>
+
+        </div>
+
+        <!-- Notification 2 -->
+
+        <div class="notification-card">
+
+            <div class="notification-icon">
+                <i class="fa-solid fa-chart-line"></i>
+            </div>
+
+            <div class="notification-content">
+                <h3>Result Published</h3>
+                <p>Your DBMS semester results are now available.</p>
+                <span class="time">5 hours ago</span>
+            </div>
+
+        </div>
+
+        <!-- Notification 3 -->
+
+        <div class="notification-card">
+
+            <div class="notification-icon">
+                <i class="fa-solid fa-calendar-check"></i>
+            </div>
+
+            <div class="notification-content">
+                <h3>Attendance Updated</h3>
+                <p>Your attendance percentage has been updated.</p>
+                <span class="time">1 day ago</span>
+            </div>
+
+        </div>
+
+        <!-- Notification 4 -->
+
+        <div class="notification-card">
+
+            <div class="notification-icon">
+                <i class="fa-solid fa-bullhorn"></i>
+            </div>
+
+            <div class="notification-content">
+                <h3>Exam Announcement</h3>
+                <p>Mid semester exams start from next Monday.</p>
+                <span class="time">2 days ago</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
